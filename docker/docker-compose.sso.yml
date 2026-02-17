@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-pixelfed:
+    build: ..
+    image: dcentral-pixelfed:latest
+    container_name: dcentral-pixelfed-sso
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
